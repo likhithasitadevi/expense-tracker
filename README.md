@@ -1,16 +1,54 @@
-# React + Vite
+## Expense Tracker
+A modern expense tracking web application built with React and Vite, designed to help users manage their income, expenses, savings, and monthly budgets through an intuitive, easy-to-use dashboard.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview 
+Expense Tracker provides a clean and responsive interface for monitoring personal finances in real time. Users can log income and expenses, track budgets, visualize spending patterns through interactive charts, and review their complete transaction history — all within a sleek, modern dark-themed UI.
 
-Currently, two official plugins are available:
+## Features 
+Financial Dashboard – Get an at-a-glance summary of income, expenses, and overall financial health.
+Income & Expense Management – Quickly add, edit, and categorize transactions.
+Budget Tracker – Set and monitor monthly budgets to stay on top of spending.
+Savings Calculation – Automatically calculate savings based on income and expenses.
+Transaction History – View a detailed, searchable log of all past transactions.
+Reports & Analytics – Visualize financial trends with interactive Chart.js graphs.
+Responsive Design – Seamless experience across desktop, tablet, and mobile devices.
+Modern Dark UI – A visually appealing, eye-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- React.js
+- JavaScript (ES6)
+- Vite
+- CSS3
+- Chart.js
+- Netlify
+- Git & GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Live Demo
 
-## Expanding the ESLint configuration
+https://expense-tracker-212.netlify.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+Prerequisites : Node.js and npm installed on your machine.
+
+## Installation
+git clone https://github.com/likhithasitadevi/expense-tracker.git
+cd expense-tracker
+npm install
+
+## Run Locally
+npm run dev
+
+## Build for Production
+npm run build
+
+## Contributing
+Contributions, issues, and feature requests are welcome. Feel free to check the issues page if you'd like to contribute.
+
+## Author
+Likhitha
+
+GitHub: @likhithasitadevi
+
+## License
+This project is open source and available for personal and educational use.
